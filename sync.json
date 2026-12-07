@@ -1,0 +1,6 @@
+{
+  "about": "Data freshness shown on the home page. One entry per source. A scheduled extractor in tools/extractors/<id>/ stamps data/<id>/sync.json whenever new data lands.",
+  "sources": [
+    { "id": "festivals", "label": "Music festivals, kinds of music, places, usual months, descriptions and logos from Wikidata, Wikipedia and Commons", "schedule": "weekly" }
+  ]
+}
