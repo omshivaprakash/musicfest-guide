@@ -239,6 +239,7 @@ async function start() {
     about.append(document.querySelector('#home .lsw').cloneNode(true));
     section('Use it as an app', 'The site is plain files with no server of its own. Add it to your home screen from your browser’s menu, and it opens offline once you have visited.');
     section('Corrections, removal and contact', 'Spotted a mistake, or want a festival or image changed or removed? ', [`${G}/issues/new`, 'Open an issue on GitHub'], ' and say what and where.');
+    section('Idea and credit', 'The idea for this guide, its direction and what goes into it come from ', ['https://omshivaprakash.github.io/', 'omshivaprakash'], '. Having the idea counts as much as building the site or gathering the data: each is an equal contribution, and each is credited. The facts themselves come from the people who record festivals on Wikidata and Wikipedia, from the festivals’ own published programmes, and from everyone who sends a correction.');
     section('', 'Code, data and documentation: ', [G, 'github.com/omshivaprakash/musicfest-guide'], ' · Built by ', ['https://omshivaprakash.github.io/', 'omshivaprakash'], '.');
     content.append(about);
   }
